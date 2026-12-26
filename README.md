@@ -13,23 +13,29 @@ This repository contains the data and results of a capstone project on how large
 ```
 ├── README.md
 ├── data/
-│   ├── descriptions_llm.csv
-│   ├── place_names.csv
-│   ├── named_entities.csv
-│   ├── entity_normalization_map.csv
-│   └── place_gazetteer.csv
+│   ├── human/
+│       ├── descriptions_human.csv
+│       ├── name_extractions_human.csv
+│       └── entity_normalization_map.csv
+│   ├── llm/
+│       ├── descriptions_llm.csv
+│       ├── name_extraction_llm.csv
+│       └── place_extraction_llm.csv
 ├── results/
-│   ├── jaccard_pairs.csv
-│   ├── jaccard_mean.csv
-│   ├── jaccard_ai_human.csv
-│   ├── jaccard_human_places.csv
-│   ├── jaccard_human_entities.csv
-│   ├── cosine_cross_perspective.csv
-│   ├── cosine_cross_config.csv
-│   ├── cosine_ai_human.csv
-│   └── cosine_human_human.csv
-└── maps/
-    └── kde/
+│   ├── semantic_signature/
+│       ├── human/
+│       ├── human_human/
+│       ├── llm/
+│           ├── cross-configuration
+│           ├── cross-perspective_cosine
+│           └── cross-perspective_jaccard
+│       ├── llm_human/
+│           ├── cosine
+│           ├── jaccard_entities
+│           └── jaccard_places
+│   ├── spatial_signature
+│       ├── human_KDE
+│       └── llm_KDE
 ```
 
 All CSV files are UTF-8 and comma-separated. Descriptions contain line breaks inside quoted fields, so open them with a CSV reader rather than line by line.
