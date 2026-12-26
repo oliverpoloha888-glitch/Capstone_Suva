@@ -1,0 +1,339 @@
+Model,Reason,Perspective,Iteration,name_entity,entity_norm,entity_type
+Human,,human-written,1,Fijian,fijian,LANGUAGE
+Human,,human-written,1,Hindi,hindi,LANGUAGE
+Human,,human-written,1,English,english,LANGUAGE
+Human,,human-written,1,Fiji School of Medicine,fiji school of medicine,ORG
+Human,,human-written,1,University of the South Pacific,university of the south pacific,ORG
+Human,,human-written,1,Pacific Theological College,pacific theological college,ORG
+Human,,human-written,1,Protestant,protestant,NORP
+Human,,human-written,1,Pacific Regional Seminary,pacific regional seminary,ORG
+Human,,human-written,1,Roman Catholic,roman catholic,NORP
+Human,,human-written,1,Pacific Islands Forum,pacific islands forum,ORG
+Human,,human-written,1,Secretariat of the Pacific Community,secretariat of the pacific community,ORG
+Human,,human-written,1,Fiji Museum,fiji museum,ORG
+Human,,human-written,2,British,british,NORP
+Human,,human-written,2,Fiji Museum,fiji museum,ORG
+Human,,human-written,2,Fiji Museum,fiji museum,ORG
+Human,,human-written,2,Fijian,fijian,NORP
+Human,,human-written,2,Fiji Museum,fiji museum,ORG
+Human,,human-written,2,Fiji Museum,fiji museum,ORG
+Human,,human-written,2,Fijian,fijian,NORP
+Human,,human-written,3,Living in Suva,living in suva,PERSON
+Human,,human-written,3,New World,new world,ORG
+Human,,human-written,3,Extra Supermarket,extra supermarket,ORG
+Human,,human-written,3,MH,mh,ORG
+Human,,human-written,3,RB Patel,rb patel,ORG
+Human,,human-written,3,Water Authority of Fiji,water authority of fiji,ORG
+Human,,human-written,3,Energy Fiji Limited,energy fiji limited,ORG
+Human,,human-written,3,Harcourt Suva,harcourt suva,ORG
+Human,,human-written,3,aussie,aussie,NORP
+Human,,human-written,3,USP,usp,ORG
+Human,,human-written,3,English,english,LANGUAGE
+Human,,human-written,3,USP,usp,ORG
+Human,,human-written,3,USP,usp,ORG
+Human,,human-written,3,Facebook,facebook,ORG
+Human,,human-written,3,USP,usp,ORG
+Human,,human-written,3,chinese,chinese,NORP
+Human,,human-written,3,USP,usp,ORG
+Human,,human-written,3,Joji,joji,ORG
+Human,,human-written,3,Cost U-less,cost u-less,ORG
+Human,,human-written,3,Vodafone,vodafone,ORG
+Human,,human-written,3,USP,usp,ORG
+Human,,human-written,3,I-taukei,i-taukei,ORG
+Human,,human-written,3,fijian,fijian,NORP
+Human,,human-written,3,Fijians,fijian,NORP
+Human,,human-written,3,Facebook,facebook,ORG
+Human,,human-written,3,USP,usp,ORG
+Human,,human-written,3,iTaukei,itaukei,NORP
+Human,,human-written,3,i-taukei,i-taukei,NORP
+Human,,human-written,3,Fijian,fijian,NORP
+Human,,human-written,3,Homecoming,homecoming,ORG
+Human,,human-written,3,caucasian,caucasian,NORP
+Human,,human-written,3,iTaukei,itaukei,ORG
+Human,,human-written,3,itaukei,itaukei,NORP
+Human,,human-written,3,itaukei,itaukei,NORP
+Human,,human-written,3,COVID,covid,EVENT
+Human,,human-written,4,Fiji Museum,fiji museum,ORG
+Human,,human-written,4,Fijian,fijian,NORP
+Human,,human-written,4,GPH,gph,ORG
+Human,,human-written,4,Holiday Inn,holiday inn,ORG
+Human,,human-written,4,Fiji Museum,fiji museum,ORG
+Human,,human-written,4,Fiji Museum,fiji museum,ORG
+Human,,human-written,4,GPH,gph,ORG
+Human,,human-written,4,Holiday Inn,holiday inn,ORG
+Human,,human-written,4,Japanese,japanese,NORP
+Human,,human-written,4,indian,indian,NORP
+Human,,human-written,5,Fijian,fijian,NORP
+Human,,human-written,5,Hindi,hindi,LANGUAGE
+Human,,human-written,5,European,european,NORP
+Human,,human-written,5,Bauan,bauan,NORP
+Human,,human-written,5,Seru Epenisa Cakobau,seru epenisa cakobau,PERSON
+Human,,human-written,5,Australian,australian,NORP
+Human,,human-written,5,Polynesia Company,polynesia company,ORG
+Human,,human-written,5,F. E. Pratt,f. e. pratt,PERSON
+Human,,human-written,5,Royal Engineers,royal engineers,ORG
+Human,,human-written,5,W. Stephens,w. stephens,PERSON
+Human,,human-written,5,R. W. Stewart,r. w. stewart,PERSON
+Human,,human-written,5,Municipal Constitution Ordinance,municipal constitution ordinance,LAW
+Human,,human-written,5,South Pacific Games,south pacific games,EVENT
+Human,,human-written,5,Fijian,fijian,NORP
+Human,,human-written,5,Parliament,parliament,ORG
+Human,,human-written,5,Köppen,köppen,ORG
+Human,,human-written,5,Arthur Gordon,arthur gordon,PERSON
+Human,,human-written,5,Indigenous Fijians,indigenous fijian,NORP
+Human,,human-written,5,Indo-Fijians,indo-fijian,NORP
+Human,,human-written,5,Rotumans,rotuman,NORP
+Human,,human-written,5,Lauans,lauans,NORP
+Human,,human-written,5,Rambians,rambians,NORP
+Human,,human-written,5,Europeans,european,NORP
+Human,,human-written,5,Kaivalagi,kaivalagi,NORP
+Human,,human-written,5,part-Europeans,part-european,NORP
+Human,,human-written,5,European,european,NORP
+Human,,human-written,5,Fijian,fijian,NORP
+Human,,human-written,5,Kailoma,kailoma,NORP
+Human,,human-written,5,Chinese,chinese,LANGUAGE
+Human,,human-written,5,English,english,LANGUAGE
+Human,,human-written,5,Fijian,fijian,LANGUAGE
+Human,,human-written,5,Hindi,hindi,LANGUAGE
+Human,,human-written,5,University of the South Pacific,university of the south pacific,ORG
+Human,,human-written,5,Suva City Council,suva city council,ORG
+Human,,human-written,5,Fijian,fijian,NORP
+Human,,human-written,5,Chandu Umaria,chandu umaria,PERSON
+Human,,human-written,5,Parliament of Fiji,parliament of fiji,ORG
+Human,,human-written,5,Fijian,fijian,NORP
+Human,,human-written,5,University of the South Pacific,university of the south pacific,ORG
+Human,,human-written,5,USP,usp,ORG
+Human,,human-written,5,New Zealand No. 5 Squadron RNZAF,new zealand no. 5 squadron rnzaf,ORG
+Human,,human-written,5,USP,usp,ORG
+Human,,human-written,5,USP,usp,ORG
+Human,,human-written,5,Fiji Museum,fiji museum,ORG
+Human,,human-written,5,Fijian,fijian,NORP
+Human,,human-written,5,TappooCity,tappoocity,ORG
+Human,,human-written,5,FNPF,fnpf,ORG
+Human,,human-written,5,Tappoo Group of Companies,tappoo group of companies,ORG
+Human,,human-written,5,University of the South Pacific,university of the south pacific,ORG
+Human,,human-written,5,Economy,economy,ORG
+Human,,human-written,5,Fijians,fijian,NORP
+Human,,human-written,5,Indian,indian,NORP
+Human,,human-written,5,ANZ,anz,ORG
+Human,,human-written,5,Westpac,westpac,ORG
+Human,,human-written,5,Fijian,fijian,NORP
+Human,,human-written,5,Air Pacific,air pacific,ORG
+Human,,human-written,5,Fiji Airways,fiji airways,ORG
+Human,,human-written,5,Air Fiji,air fiji,ORG
+Human,,human-written,5,Institutions,institutions,ORG
+Human,,human-written,5,TRAFFIC Oceania South Pacific Programme,traffic oceania south pacific programme,ORG
+Human,,human-written,5,UK Foreign and Commonwealth Office,uk foreign and commonwealth office,ORG
+Human,,human-written,5,WWF South Pacific Programme,wwf south pacific programme,ORG
+Human,,human-written,5,World Wide Fund for Nature,world wide fund for nature,ORG
+Human,,human-written,5,Fiji School of Medicine,fiji school of medicine,ORG
+Human,,human-written,5,Council of Regional Organisations in the Pacific,council of regional organisations in the pacific,ORG
+Human,,human-written,5,University of Fiji,university of fiji,ORG
+Human,,human-written,5,Fiji School of Nursing,fiji school of nursing,ORG
+Human,,human-written,5,University of the South Pacific,university of the south pacific,ORG
+Human,,human-written,5,Fiji National University,fiji national university,ORG
+Human,,human-written,5,Fiji College of Advanced Learning,fiji college of advanced learning,ORG
+Human,,human-written,5,TPAF,tpaf,ORG
+Human,,human-written,5,Training and Productivity Authority of Fiji,training and productivity authority of fiji,ORG
+Human,,human-written,5,Pacific Community,pacific community,ORG
+Human,,human-written,5,SPC,spc,ORG
+Human,,human-written,5,Pacific Islands Forum Secretariat,pacific islands forum secretariat,ORG
+Human,,human-written,5,South Pacific Applied Geoscience Commission,south pacific applied geoscience commission,ORG
+Human,,human-written,5,SOPAC,sopac,ORG
+Human,,human-written,5,St John's Theological College,st john's theological college,ORG
+Human,,human-written,5,Pacific Regional Seminary,pacific regional seminary,ORG
+Human,,human-written,5,PRS,prs,ORG
+Human,,human-written,5,Pacific Theological College,pacific theological college,ORG
+Human,,human-written,5,PTC,ptc,ORG
+Human,,human-written,5,Femmus School of Hospitality,femmus school of hospitality,ORG
+Human,,human-written,5,Yat Sen School,yat sen school,ORG
+Human,,human-written,5,Alliance Française,alliance française,ORG
+Human,,human-written,5,Greenpeace Pacific,greenpeace pacific,ORG
+Human,,human-written,5,UNDP,undp,ORG
+Human,,human-written,5,Asian Development Bank Headquarters,asian development bank headquarters,ORG
+Human,,human-written,5,Independence of Fiji,independence of fiji,EVENT
+Human,,human-written,5,Kingsford Smith,kingsford smith,PERSON
+Human,,human-written,5,John Bates Thurston,john bates thurston,PERSON
+Human,,human-written,5,Fiji Museum,fiji museum,ORG
+Human,,human-written,5,UB40,ub40,ORG
+Human,,human-written,5,Lucky Dube,lucky dube,PERSON
+Human,,human-written,5,O'Yaba,o'yaba,PERSON
+Human,,human-written,5,Sean Kingston,sean kingston,PERSON
+Human,,human-written,5,Bollywood,bollywood,ORG
+Human,,human-written,5,Shaan,shaan,PERSON
+Human,,human-written,5,Sonu Nigam,sonu nigam,PERSON
+Human,,human-written,5,Sunidhi Chauhan,sunidhi chauhan,PERSON
+Human,,human-written,5,Shah Rukh Khan,shah rukh khan,PERSON
+Human,,human-written,5,Priyanka Chopra,priyanka chopra,PERSON
+Human,,human-written,5,Johnny Lever,johnny lever,PERSON
+Human,,human-written,5,Dino Morea,dino morea,PERSON
+Human,,human-written,5,Rajpal Yadav,rajpal yadav,PERSON
+Human,,human-written,5,Sunny Leone,sunny leone,PERSON
+Human,,human-written,5,Fijian,fijian,NORP
+Human,,human-written,5,Indian,indian,NORP
+Human,,human-written,5,Chinese,chinese,NORP
+Human,,human-written,5,American,american,NORP
+Human,,human-written,5,Fijians,fijian,NORP
+Human,,human-written,5,Indian,indian,NORP
+Human,,human-written,5,Indian,indian,NORP
+Human,,human-written,5,Fijian,fijian,NORP
+Human,,human-written,5,Sports,sports,ORG
+Human,,human-written,5,Coca-Cola Games,coca-cola games,EVENT
+Human,,human-written,5,Pacific Games,pacific games,EVENT
+Human,,human-written,5,Games,games,EVENT
+Human,,human-written,5,Pacific Games,pacific games,EVENT
+Human,,human-written,5,Fiji One,fiji one,ORG
+Human,,human-written,5,FBC TV,fbc tv,ORG
+Human,,human-written,5,MAI TV,mai tv,ORG
+Human,,human-written,5,Fiji Ministry of Information,fiji ministry of information,ORG
+Human,,human-written,5,Fiji One,fiji one,ORG
+Human,,human-written,5,National News,national news,WORK_OF_ART
+Human,,human-written,5,FBC TV,fbc tv,ORG
+Human,,human-written,5,FBC News,fbc news,WORK_OF_ART
+Human,,human-written,5,Sky Pacific,sky pacific,ORG
+Human,,human-written,5,Pacific Broadcasting Services Fiji,pacific broadcasting services fiji,ORG
+Human,,human-written,5,Fijian Broadcasting Corporation,fijian broadcasting corporation,ORG
+Human,,human-written,5,FBC,fbc,ORG
+Human,,human-written,5,Communications Fiji Limited,communications fiji limited,ORG
+Human,,human-written,5,CFL,cfl,ORG
+Human,,human-written,5,Fiji Times,fiji times,ORG
+Human,,human-written,5,Fiji Sun,fiji sun,ORG
+Human,,human-written,5,Fiji Post,fiji post,ORG
+Human,,human-written,5,Inside Fiji,inside fiji,ORG
+Human,,human-written,5,Nai Lalakai,nai lalakai,ORG
+Human,,human-written,5,iTaukei,itaukei,LANGUAGE
+Human,,human-written,5,Shanti Dut,shanti dut,ORG
+Human,,human-written,5,Fiji Hindi,fiji hindi,LANGUAGE
+Human,,human-written,5,Hindi,hindi,LANGUAGE
+Human,,human-written,5,Repúblika,repúblika,ORG
+Human,,human-written,5,Islands Business,islands business,ORG
+Human,,human-written,5,Fashion Council of Fiji,fashion council of fiji,ORG
+Human,,human-written,5,Fijian Fashion Festival,fijian fashion festival,EVENT
+Human,,human-written,5,Central Transport Co,central transport co,ORG
+Human,,human-written,5,Petero Civoniceva,petero civoniceva,PERSON
+Human,,human-written,5,Australian,australian,NORP
+Human,,human-written,5,Noor Dean,noor dean,PERSON
+Human,,human-written,5,Indian,indian,NORP
+Human,,human-written,5,Suva City Council,suva city council,ORG
+Human,,human-written,5,House of Representatives,house of representatives,ORG
+Human,,human-written,5,Josua Koroibulu,josua koroibulu,PERSON
+Human,,human-written,5,Nalini Krishan,nalini krishan,PERSON
+Human,,human-written,5,Star Wars,star wars,WORK_OF_ART
+Human,,human-written,5,Craig Parker,craig parker,PERSON
+Human,,human-written,5,Paulini,paulini,PERSON
+Human,,human-written,5,Australian,australian,NORP
+Human,,human-written,5,Don Dunstan,don dunstan,PERSON
+Human,,human-written,5,Semi Radradra,semi radradra,PERSON
+Human,,human-written,5,Parramatta Eels,parramatta eels,ORG
+Human,,human-written,5,Waisale Serevi,waisale serevi,PERSON
+Human,,human-written,5,Fiji Rugby Team,fiji rugby team,ORG
+Human,,human-written,5,Devanesh Sharma,devanesh sharma,PERSON
+Human,,human-written,5,Fiji Law Society,fiji law society,ORG
+Human,,human-written,5,Jimmy Snuka,jimmy snuka,PERSON
+Human,,human-written,5,Sitiveni Sivivatu,sitiveni sivivatu,PERSON
+Human,,human-written,5,All Black Chiefs,all black chiefs,ORG
+Human,,human-written,5,Super rugby,super rugby,ORG
+Human,,human-written,5,Semi Tadulala,semi tadulala,PERSON
+Human,,human-written,5,Gloucester Rugby,gloucester rugby,ORG
+Human,,human-written,5,Melbourne Storm,melbourne storm,ORG
+Human,,human-written,5,Bradford Bulls,bradford bulls,ORG
+Human,,human-written,5,Lote Tuqiri,lote tuqiri,PERSON
+Human,,human-written,5,Australian,australian,NORP
+Human,,human-written,5,Tarisi Vunidilo,tarisi vunidilo,PERSON
+Human,,human-written,5,Fijian,fijian,NORP
+Human,,human-written,5,Marques Whippy,marques whippy,PERSON
+Human,,human-written,5,Veniana Tuibulia,veniana tuibulia,PERSON
+Human,,human-written,5,Oceania Judo Championship,oceania judo championship,EVENT
+Human,,human-written,5,Korina Miller,korina miller,PERSON
+Human,,human-written,5,Robyn Jones,robyn jones,PERSON
+Human,,human-written,5,Leonardo Pinheiro,leonardo pinheiro,PERSON
+Human,,human-written,5,Lonely Planet,lonely planet,ORG
+Human,,human-written,5,Suva City Library,suva city library,ORG
+Human,,human-written,5,S Baksh,s baksh,PERSON
+Human,,human-written,5,"Pluralism and Social Change in Suva City, Fiji","pluralism and social change in suva city, fiji",WORK_OF_ART
+Human,,human-written,5,Alexander Mamak,alexander mamak,PERSON
+Human,,human-written,5,A History of the Pacific Islands: Passages Through Tropical Time,a history of the pacific islands: passages through tropical time,WORK_OF_ART
+Human,,human-written,5,Deryck Scarr,deryck scarr,PERSON
+Human,,human-written,5,Frommer's South Pacific,frommer's south pacific,ORG
+Human,,human-written,5,Bill Goodwin,bill goodwin,PERSON
+Human,,human-written,5,Wikivoyage,wikivoyage,ORG
+Human,,human-written,5,Suva City Council,suva city council,ORG
+Human,,human-written,6,WikiTravel,wikitravel,ORG
+Human,,human-written,6,Understand,understand,ORG
+Human,,human-written,6,University of the South Pacific,university of the south pacific,ORG
+Human,,human-written,6,Fiji Airways,fiji airways,ORG
+Human,,human-written,6,Fijian,fijian,NORP
+Human,,human-written,6,Fijian,fijian,NORP
+Human,,human-written,6,Holiday Inn,holiday inn,ORG
+Human,,human-written,6,MHCC,mhcc,ORG
+Human,,human-written,6,Indian,indian,NORP
+Human,,human-written,6,Indian,indian,NORP
+Human,,human-written,6,Singh,singh,ORG
+Human,,human-written,6,Fijian,fijian,NORP
+Human,,human-written,6,Southern Cross,southern cross,ORG
+Human,,human-written,6,Holiday Inn,holiday inn,ORG
+Human,,human-written,6,Chinese,chinese,NORP
+Human,,human-written,6,Ashiyana,ashiyana,ORG
+Human,,human-written,6,Indian,indian,NORP
+Human,,human-written,6,Maya Dhaba,maya dhaba,ORG
+Human,,human-written,6,Fr,fr,ORG
+Human,,human-written,6,FJD,fjd,ORG
+Human,,human-written,6,Scott,scott,ORG
+Human,,human-written,6,Southern Cross Hotel,southern cross hotel,ORG
+Human,,human-written,6,European,european,NORP
+Human,,human-written,6,Palm Court Bistro,palm court bistro,ORG
+Human,,human-written,6,ANZ Bank,anz bank,ORG
+Human,,human-written,6,Outdoor Cafe,outdoor cafe,ORG
+Human,,human-written,6,Palm Court Bistro,palm court bistro,ORG
+Human,,human-written,6,Bulaccinos,bulaccinos,ORG
+Human,,human-written,6,McDonald,mcdonald,ORG
+Human,,human-written,6,Fiji Indian,fiji indian,NORP
+Human,,human-written,6,Chinese,chinese,NORP
+Human,,human-written,6,chinese,chinese,NORP
+Human,,human-written,6,Sleep,sleep,ORG
+Human,,human-written,6,Holiday Inn,holiday inn,ORG
+Human,,human-written,6,Raintree Lodge,raintree lodge,ORG
+Human,,human-written,6,Tanoa Plaza Suva Hotel,tanoa plaza suva hotel,ORG
+Human,,human-written,6,Colonial Lodge,colonial lodge,ORG
+Human,,human-written,6,Southern Cross Hotel,southern cross hotel,ORG
+Human,,human-written,6,Southern Cross Hotel,southern cross hotel,ORG
+Human,,human-written,6,Suva Southern Cross Hotel,suva southern cross hotel,ORG
+Human,,human-written,6,Coral Sun,coral sun,ORG
+Human,,human-written,7,University of the South Pacific,university of the south pacific,ORG
+Human,,human-written,7,Fiji Airways,fiji airways,ORG
+Human,,human-written,7,Fiji Museum,fiji museum,ORG
+Human,,human-written,7,Fiji Museum,fiji museum,ORG
+Human,,human-written,7,Fijian,fijian,NORP
+Human,,human-written,7,Fijian,fijian,NORP
+Human,,human-written,7,Indian,indian,NORP
+Human,,human-written,7,Indian,indian,NORP
+Human,,human-written,7,Southern Cross,southern cross,ORG
+Human,,human-written,7,Holiday Inn,holiday inn,ORG
+Human,,human-written,7,Chinese,chinese,NORP
+Human,,human-written,7,McDonald,mcdonald,ORG
+Human,,human-written,7,Nando,nando,ORG
+Human,,human-written,7,Singh,singh,ORG
+Human,,human-written,7,Fijian,fijian,NORP
+Human,,human-written,7,Ashiyana,ashiyana,ORG
+Human,,human-written,7,Indian,indian,NORP
+Human,,human-written,7,Scott,scott,ORG
+Human,,human-written,7,Southern Cross Hotel,southern cross hotel,ORG
+Human,,human-written,7,European,european,NORP
+Human,,human-written,7,Palm Court Bistro,palm court bistro,ORG
+Human,,human-written,7,ANZ Bank,anz bank,ORG
+Human,,human-written,7,Outdoor Cafe,outdoor cafe,ORG
+Human,,human-written,7,Palm Court Bistro,palm court bistro,ORG
+Human,,human-written,7,Zam Zam Resaturant,zam zam resaturant,ORG
+Human,,human-written,7,Indo-Fijian,indo-fijian,NORP
+Human,,human-written,7,BSP Central Food Court,bsp central food court,ORG
+Human,,human-written,7,Indian,indian,NORP
+Human,,human-written,7,Chinese,chinese,NORP
+Human,,human-written,7,Holiday Inn,holiday inn,ORG
+Human,,human-written,7,Rainforest Eco Lodge,rainforest eco lodge,ORG
+Human,,human-written,7,Tanoa Plaza Suva Hotel,tanoa plaza suva hotel,ORG
+Human,,human-written,7,Colonial Lodge,colonial lodge,ORG
+Human,,human-written,7,Grand Pacific Hotel,grand pacific hotel,ORG
+Human,,human-written,7,Coral Sun,coral sun,ORG
+Human,,human-written,7,run,run,ORG
+Human,,human-written,7,Patterson Brothers Shipping,patterson brothers shipping,ORG
+Human,,human-written,7,Patterson Brothers Shipping,patterson brothers shipping,ORG

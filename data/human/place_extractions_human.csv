@@ -1,0 +1,216 @@
+Model,Reason,Perspective,Iteration,place,place_type,area,latitude,longitude,matched_text,response_row
+Human,human,human-written,1,Suva Point,area,Suva City,-18.1491526,178.4542879,Suva Point,2
+Human,human,human-written,1,Nausori,town,Nausori,-18.02444,178.54543,Rewa River,2
+Human,human,human-written,1,Suva Harbour,water,Suva City,-18.1317092,178.4100782,Suva Harbour,2
+Human,human,human-written,1,Government Buildings / Parliament,landmark,Suva City,-18.1455596,178.4241051,Government Buildings,2
+Human,human,human-written,1,Fiji School of Medicine,education,Suva City,-18.1343982,178.4363572,Fiji School of Medicine,2
+Human,human,human-written,1,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,University of the South Pacific,2
+Human,human,human-written,1,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,2
+Human,human,human-written,2,Nausori,town,Nausori,-18.02444,178.54543,Nausori,3
+Human,human,human-written,2,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,3
+Human,human,human-written,2,Thurston Gardens,park,Suva City,-18.1491195,178.4246187,Thurston Gardens,3
+Human,human,human-written,2,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,3
+Human,human,human-written,2,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,3
+Human,human,human-written,2,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,3
+Human,human,human-written,2,Thurston Gardens,park,Suva City,-18.1491195,178.4246187,Thurston Gardens,3
+Human,human,human-written,2,Thurston Gardens,park,Suva City,-18.1491195,178.4246187,Thurston Gardens,3
+Human,human,human-written,2,Government Buildings / Parliament,landmark,Suva City,-18.1455596,178.4241051,Government Buildings,3
+Human,human,human-written,3,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,USP,4
+Human,human,human-written,3,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,USP campus,4
+Human,human,human-written,3,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,USP,4
+Human,human,human-written,3,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,USP's,4
+Human,human,human-written,3,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,USP,4
+Human,human,human-written,3,Damodar City,shopping,Suva City,-18.1458737,178.4481365,Damodar City,4
+Human,human,human-written,3,Flagstaff,suburb,Suva City,-18.1428898,178.4380808,Flagstaff,4
+Human,human,human-written,3,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,USP campus,4
+Human,human,human-written,3,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,USP,4
+Human,human,human-written,3,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,USP,4
+Human,human,human-written,3,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,USP,4
+Human,human,human-written,3,Suva Bus Station,transport,Suva City,-18.1353872,178.4248792,Suva bus stand,4
+Human,human,human-written,3,Princes Road,street,Suva City,-18.1257858,178.4394914,Princes Rd,4
+Human,human,human-written,4,Colo-i-Suva Forest Park,nature,Greater Suva,-18.057049,178.3852083,Colo-i-Suva,5
+Human,human,human-written,4,Mount Korobaba,nature,Greater Suva,-18.0857505,178.3820247,Mt. Korobaba,5
+Human,human,human-written,4,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,5
+Human,human,human-written,4,Suva Seawall,landmark,Suva City,-18.1606795,178.4276356,seawall,5
+Human,human,human-written,4,Laucala (USP area),suburb,Suva City,-18.1505456,178.4437101,Laucala,5
+Human,human,human-written,4,Grand Pacific Hotel,landmark,Suva City,-18.1471566,178.4227537,GPH,5
+Human,human,human-written,4,Holiday Inn Suva,hospitality,Suva City,-18.1453357,178.4227503,Holiday Inn,5
+Human,human,human-written,4,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,5
+Human,human,human-written,4,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,5
+Human,human,human-written,4,Suva Seawall,landmark,Suva City,-18.1606795,178.4276356,seawall,5
+Human,human,human-written,4,Nausori,town,Nausori,-18.02444,178.54543,Nausori,5
+Human,human,human-written,4,Grand Pacific Hotel,landmark,Suva City,-18.1471566,178.4227537,GPH,5
+Human,human,human-written,4,Holiday Inn Suva,hospitality,Suva City,-18.1453357,178.4227503,Holiday Inn,5
+Human,human,human-written,4,Daikoku,hospitality,Suva City,-18.1435054,178.4234666,Daikoku,5
+Human,human,human-written,5,Nasinu,town,Nasinu,-18.07051,178.51313,Nasinu,6
+Human,human,human-written,5,Lami,town,Lami,-18.11094,178.40943,Lami,6
+Human,human,human-written,5,Nasinu,town,Nasinu,-18.07051,178.51313,Nasinu,6
+Human,human,human-written,5,Nausori,town,Nausori,-18.02444,178.54543,Nausori,6
+Human,human,human-written,5,Lami,town,Lami,-18.11094,178.40943,Lami,6
+Human,human,human-written,5,Muanikau,suburb,Suva City,-18.1567551,178.4393254,Muanikau,6
+Human,human,human-written,5,Samabula,suburb,Suva City,-18.1173104,178.4426504,Samabula,6
+Human,human,human-written,5,Tamavua,suburb,Suva City,-18.110378,178.4412491,Tamavua,6
+Human,human,human-written,5,Cunningham,suburb,Suva City,-18.1091484,178.4633096,Cunningham,6
+Human,human,human-written,5,Laucala Bay,water,Suva City,-18.1499449,178.4439173,Laucala Bay,6
+Human,human,human-written,5,Suva Harbour,water,Suva City,-18.1317092,178.4100782,Suva Harbour,6
+Human,human,human-written,5,Government Buildings / Parliament,landmark,Suva City,-18.1455596,178.4241051,Parliament,6
+Human,human,human-written,5,Tamavua,suburb,Suva City,-18.110378,178.4412491,Tamavua,6
+Human,human,human-written,5,Samabula,suburb,Suva City,-18.1173104,178.4426504,Samabula,6
+Human,human,human-written,5,Muanikau,suburb,Suva City,-18.1567551,178.4393254,Muanikau,6
+Human,human,human-written,5,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,University of the South Pacific's,6
+Human,human,human-written,5,Nasinu,town,Nasinu,-18.07051,178.51313,Nasinu,6
+Human,human,human-written,5,Suva City Carnegie Library,landmark,Suva City,-18.1421465,178.4231477,Suva City Carnegie Library,6
+Human,human,human-written,5,Government Buildings / Parliament,landmark,Suva City,-18.1455596,178.4241051,Parliament of Fiji,6
+Human,human,human-written,5,Ratu Sukuna Road,street,Suva City,-18.1457323,178.4406081,Ratu Sukuna Road,6
+Human,human,human-written,5,Government House (State House),landmark,Suva City,-18.1517624,178.4260008,Government House,6
+Human,human,human-written,5,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,University of the South Pacific (USP),6
+Human,human,human-written,5,Laucala Bay,water,Suva City,-18.1499449,178.4439173,Laucala Bay,6
+Human,human,human-written,5,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,USP,6
+Human,human,human-written,5,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,USP,6
+Human,human,human-written,5,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,6
+Human,human,human-written,5,Thurston Gardens,park,Suva City,-18.1491195,178.4246187,Thurston Gardens,6
+Human,human,human-written,5,Suva Point,area,Suva City,-18.1491526,178.4542879,Suva Point,6
+Human,human,human-written,5,Thurston Gardens,park,Suva City,-18.1491195,178.4246187,Thurston Gardens,6
+Human,human,human-written,5,Cumming Street,street,Suva City,-18.1381676,178.4264482,Cumming Street,6
+Human,human,human-written,5,Cumming Street,street,Suva City,-18.1381676,178.4264482,Cumming Street,6
+Human,human,human-written,5,Suva CBD (downtown),area,Suva City,-18.1397854,178.4228263,Suva Central,6
+Human,human,human-written,5,Mid-City Mall,shopping,Suva City,-18.1384785,178.4270537,Mid-City Mall,6
+Human,human,human-written,5,MHCC (Morris Hedstrom City Centre),shopping,Suva City,-18.1376826,178.4244748,MHCC,6
+Human,human,human-written,5,Tappoo City,shopping,Suva City,-18.1373233,178.4254575,TappooCity,6
+Human,human,human-written,5,Grantham Road,street,Suva City,-18.138466,178.4492899,Grantham Road,6
+Human,human,human-written,5,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,University of the South Pacific,6
+Human,human,human-written,5,Suva Harbour,water,Suva City,-18.1317092,178.4100782,Kings Wharf,6
+Human,human,human-written,5,Walu Bay,water,Suva City,-18.1306081,178.432504,Walu Bay,6
+Human,human,human-written,5,Vatuwaqa,suburb,Suva City,-18.1309754,178.4616597,Vatuwaqa,6
+Human,human,human-written,5,Raiwaqa,suburb,Suva City,-18.1346459,178.4492571,Raiwaqa,6
+Human,human,human-written,5,Laucala Beach Estate,suburb,Suva City,-18.1114345,178.4701007,Laucala Beach,6
+Human,human,human-written,5,Cumming Street,street,Suva City,-18.1381676,178.4264482,Cumming Street,6
+Human,human,human-written,5,Victoria Parade,street,Suva City,-18.1443464,178.4233095,Victoria Parade,6
+Human,human,human-written,5,Fiji School of Medicine,education,Suva City,-18.1343982,178.4363572,Fiji School of Medicine,6
+Human,human,human-written,5,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,University of the South Pacific,6
+Human,human,human-written,5,Fiji National University,education,Suva City,-18.1258603,178.4400755,Fiji National University,6
+Human,human,human-written,5,Vodafone Arena,sport,Suva City,-18.1469316,178.4500626,Vodafone Arena,6
+Human,human,human-written,5,ANZ / HFC Bank National Stadium,sport,Suva City,-18.1502714,178.4492185,HFC Bank Stadium,6
+Human,human,human-written,5,National Gymnasium,sport,Suva City,-18.148934,178.4505696,National Gymnasium,6
+Human,human,human-written,5,Albert Park,park,Suva City,-18.1472227,178.4250597,Albert Park,6
+Human,human,human-written,5,Southern Cross Hotel,hospitality,Suva City,-18.1484577,178.4462443,Southern Cross,6
+Human,human,human-written,5,Sukuna Park,park,Suva City,-18.1397854,178.4228263,Sukuna Park,6
+Human,human,human-written,5,Suva CBD (downtown),area,Suva City,-18.1397854,178.4228263,CBD,6
+Human,human,human-written,5,Thurston Gardens,park,Suva City,-18.1491195,178.4246187,Thurston Gardens,6
+Human,human,human-written,5,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,6
+Human,human,human-written,5,Queen Elizabeth Drive,street,Suva City,-18.1606795,178.4276356,Queen Elizabeth Drive,6
+Human,human,human-written,5,Colo-i-Suva Forest Park,nature,Greater Suva,-18.057049,178.3852083,Colo-i-Suva Forest Reserve,6
+Human,human,human-written,5,ANZ / HFC Bank National Stadium,sport,Suva City,-18.1502714,178.4492185,HFC Bank Stadium,6
+Human,human,human-written,5,Gladstone Road,street,Suva City,-18.1463614,178.4263899,Gladstone Road,6
+Human,human,human-written,5,Gladstone Road,street,Suva City,-18.1463614,178.4263899,Gladstone Road,6
+Human,human,human-written,5,Suva CBD (downtown),area,Suva City,-18.1397854,178.4228263,Suva Central,6
+Human,human,human-written,5,Cumming Street,street,Suva City,-18.1381676,178.4264482,Cumming Street,6
+Human,human,human-written,5,Marks Street,street,Suva City,-18.1377579,178.4271472,Marks Street,6
+Human,human,human-written,5,Suva Flea Market,landmark,Suva City,-18.1348474,178.4264769,Flea Market,6
+Human,human,human-written,5,MHCC (Morris Hedstrom City Centre),shopping,Suva City,-18.1376826,178.4244748,MHCC,6
+Human,human,human-written,5,MHCC (Morris Hedstrom City Centre),shopping,Suva City,-18.1376826,178.4244748,Morris Hedstrom City Center,6
+Human,human,human-written,5,Tappoo City,shopping,Suva City,-18.1373233,178.4254575,Tappoo City,6
+Human,human,human-written,5,Suva CBD (downtown),area,Suva City,-18.1397854,178.4228263,Suva Central,6
+Human,human,human-written,5,Grand Pacific Hotel,landmark,Suva City,-18.1471566,178.4227537,Grand Pacific Hotel,6
+Human,human,human-written,5,Nausori Airport,transport,Nausori,-18.04333,178.55917,Nausori International Airport,6
+Human,human,human-written,5,Nasinu,town,Nasinu,-18.07051,178.51313,Nasinu,6
+Human,human,human-written,5,Nausori,town,Nausori,-18.02444,178.54543,Nausori,6
+Human,human,human-written,5,Lami,town,Lami,-18.11094,178.40943,Lami,6
+Human,human,human-written,5,Nausori,town,Nausori,-18.02444,178.54543,Rewa Bridge,6
+Human,human,human-written,5,Nausori,town,Nausori,-18.02444,178.54543,Nausori,6
+Human,human,human-written,5,Suva Harbour,water,Suva City,-18.1317092,178.4100782,Kings Wharf,6
+Human,human,human-written,5,Suva City Carnegie Library,landmark,Suva City,-18.1421465,178.4231477,Suva City Library,6
+Human,human,human-written,6,Reserve Bank of Fiji,landmark,Suva City,-18.139435,178.4251582,Reserve Bank of Fiji Building,7
+Human,human,human-written,6,Fiji School of Medicine,education,Suva City,-18.1343982,178.4363572,Fiji School of Medicine,7
+Human,human,human-written,6,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,University of the South Pacific,7
+Human,human,human-written,6,Nausori Airport,transport,Nausori,-18.04333,178.55917,Nausori International Airport,7
+Human,human,human-written,6,Nausori Airport,transport,Nausori,-18.04333,178.55917,Luvuluvu,7
+Human,human,human-written,6,Suva Municipal Market,landmark,Suva City,-18.1360081,178.4248198,Suva Municipal Market,7
+Human,human,human-written,6,Suva Curio and Handicraft Centre,landmark,Suva City,-18.1380719,178.4234356,Municipal Handicraft Centre,7
+Human,human,human-written,6,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,7
+Human,human,human-written,6,Colo-i-Suva Forest Park,nature,Greater Suva,-18.057049,178.3852083,Colo-i-Suva Forest Reserve,7
+Human,human,human-written,6,Holiday Inn Suva,hospitality,Suva City,-18.1453357,178.4227503,Holiday Inn,7
+Human,human,human-written,6,MHCC (Morris Hedstrom City Centre),shopping,Suva City,-18.1376826,178.4244748,MHCC,7
+Human,human,human-written,6,Gordon Street,street,Suva City,-18.1433507,178.4257469,Gordon Street,7
+Human,human,human-written,6,Victoria Parade,street,Suva City,-18.1443464,178.4233095,Victoria Parade,7
+Human,human,human-written,6,Tanoa Plaza,hospitality,Suva City,-18.1436948,178.4264878,Tanoa Plaza,7
+Human,human,human-written,6,Southern Cross Hotel,hospitality,Suva City,-18.1484577,178.4462443,Southern Cross,7
+Human,human,human-written,6,Holiday Inn Suva,hospitality,Suva City,-18.1453357,178.4227503,Holiday Inn,7
+Human,human,human-written,6,Queen Elizabeth Drive,street,Suva City,-18.1606795,178.4276356,Queen Elizabeth Drive,7
+Human,human,human-written,6,Suva Grammar School,education,Suva City,-18.1609535,178.4368961,Suva Grammar School,7
+Human,human,human-written,6,Southern Cross Hotel,hospitality,Suva City,-18.1484577,178.4462443,Southern Cross Hotel,7
+Human,human,human-written,6,MHCC (Morris Hedstrom City Centre),shopping,Suva City,-18.1376826,178.4244748,MHCC,7
+Human,human,human-written,6,Moala Street,street,Suva City,-18.1239127,178.4437311,Moala Street,7
+Human,human,human-written,6,Samabula,suburb,Suva City,-18.1173104,178.4426504,Samabula,7
+Human,human,human-written,6,Holiday Inn Suva,hospitality,Suva City,-18.1453357,178.4227503,Holiday Inn Suva,7
+Human,human,human-written,6,Victoria Parade,street,Suva City,-18.1443464,178.4233095,Victoria Parade,7
+Human,human,human-written,6,Princes Road,street,Suva City,-18.1257858,178.4394914,Princes Road,7
+Human,human,human-written,6,Tanoa Plaza,hospitality,Suva City,-18.1436948,178.4264878,Tanoa Plaza,7
+Human,human,human-written,6,Tanoa Plaza,hospitality,Suva City,-18.1436948,178.4264878,Tanoa Plaza,7
+Human,human,human-written,6,Southern Cross Hotel,hospitality,Suva City,-18.1484577,178.4462443,Southern Cross Hotel,7
+Human,human,human-written,6,Southern Cross Hotel,hospitality,Suva City,-18.1484577,178.4462443,Southern Cross Hotel,7
+Human,human,human-written,6,Southern Cross Hotel,hospitality,Suva City,-18.1484577,178.4462443,Southern Cross Hotel,7
+Human,human,human-written,6,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,7
+Human,human,human-written,6,Queen Elizabeth Drive,street,Suva City,-18.1606795,178.4276356,Queen Elizabeth Dr,7
+Human,human,human-written,6,Princes Road,street,Suva City,-18.1257858,178.4394914,Princes Road,7
+Human,human,human-written,6,Tamavua,suburb,Suva City,-18.110378,178.4412491,Tamavua,7
+Human,human,human-written,6,Holiday Inn Suva,hospitality,Suva City,-18.1453357,178.4227503,Holiday Inn,7
+Human,human,human-written,7,Reserve Bank of Fiji,landmark,Suva City,-18.139435,178.4251582,Reserve Bank of Fiji Building,8
+Human,human,human-written,7,Suva CBD (downtown),area,Suva City,-18.1397854,178.4228263,downtown Suva,8
+Human,human,human-written,7,Suva CBD (downtown),area,Suva City,-18.1397854,178.4228263,Central Business District,8
+Human,human,human-written,7,Suva CBD (downtown),area,Suva City,-18.1397854,178.4228263,CBD,8
+Human,human,human-written,7,Fiji School of Medicine,education,Suva City,-18.1343982,178.4363572,Fiji School of Medicine,8
+Human,human,human-written,7,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,University of the South Pacific,8
+Human,human,human-written,7,Scott Street,street,Suva City,-18.1383306,178.4243396,Scott St,8
+Human,human,human-written,7,Thomson Street,street,Suva City,-18.1382898,178.4249659,Thomson St,8
+Human,human,human-written,7,Suva CBD (downtown),area,Suva City,-18.1397854,178.4228263,downtown Suva,8
+Human,human,human-written,7,Nausori Airport,transport,Nausori,-18.04333,178.55917,Nausori International Airport,8
+Human,human,human-written,7,Nausori,town,Nausori,-18.02444,178.54543,Nausori,8
+Human,human,human-written,7,Nausori,town,Nausori,-18.02444,178.54543,Nausori,8
+Human,human,human-written,7,Nausori Airport,transport,Nausori,-18.04333,178.55917,Nausori International Airport,8
+Human,human,human-written,7,Suva Bus Station,transport,Suva City,-18.1353872,178.4248792,Suva Bus Station,8
+Human,human,human-written,7,Nausori,town,Nausori,-18.02444,178.54543,Nausori,8
+Human,human,human-written,7,Lami,town,Lami,-18.11094,178.40943,Lami,8
+Human,human,human-written,7,Colo-i-Suva Forest Park,nature,Greater Suva,-18.057049,178.3852083,Colo-i-Suva Forest Park,8
+Human,human,human-written,7,Nausori,town,Nausori,-18.02444,178.54543,Nausori,8
+Human,human,human-written,7,Nausori,town,Nausori,-18.02444,178.54543,Rewa Bridge,8
+Human,human,human-written,7,Suva CBD (downtown),area,Suva City,-18.1397854,178.4228263,Downtown Suva,8
+Human,human,human-written,7,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,8
+Human,human,human-written,7,Thurston Gardens,park,Suva City,-18.1491195,178.4246187,Thurston Gardens,8
+Human,human,human-written,7,Fiji Museum,landmark,Suva City,-18.1497022,178.4256047,Fiji Museum,8
+Human,human,human-written,7,Laucala Bay Road,street,Suva City,-18.1482217,178.4487488,Laucala Bay Road,8
+Human,human,human-written,7,ANZ / HFC Bank National Stadium,sport,Suva City,-18.1502714,178.4492185,National Stadium,8
+Human,human,human-written,7,Albert Park,park,Suva City,-18.1472227,178.4250597,Albert Park,8
+Human,human,human-written,7,ANZ / HFC Bank National Stadium,sport,Suva City,-18.1502714,178.4492185,National Stadium,8
+Human,human,human-written,7,Laucala Bay Road,street,Suva City,-18.1482217,178.4487488,Laucala Bay Road,8
+Human,human,human-written,7,University of the South Pacific (Laucala Campus),education,Suva City,-18.1505456,178.4437101,University of the South Pacific,8
+Human,human,human-written,7,ANZ / HFC Bank National Stadium,sport,Suva City,-18.1502714,178.4492185,National Stadium,8
+Human,human,human-written,7,Suva Municipal Market,landmark,Suva City,-18.1360081,178.4248198,Suva Municipal Market,8
+Human,human,human-written,7,Harris Road,street,Suva City,-18.1346992,178.4245982,Harris Rd,8
+Human,human,human-written,7,Suva Bus Station,transport,Suva City,-18.1353872,178.4248792,Suva bus station,8
+Human,human,human-written,7,Suva Curio and Handicraft Centre,landmark,Suva City,-18.1380719,178.4234356,Municipal Handicraft Centre,8
+Human,human,human-written,7,Stinson Parade,street,Suva City,-18.1380133,178.4232026,Stinson Parade,8
+Human,human,human-written,7,Suva Municipal Market,landmark,Suva City,-18.1360081,178.4248198,Suva Fish Market,8
+Human,human,human-written,7,Scott Street,street,Suva City,-18.1383306,178.4243396,Scott St,8
+Human,human,human-written,7,Tanoa Plaza,hospitality,Suva City,-18.1436948,178.4264878,Tanoa Plaza,8
+Human,human,human-written,7,Southern Cross Hotel,hospitality,Suva City,-18.1484577,178.4462443,Southern Cross,8
+Human,human,human-written,7,Holiday Inn Suva,hospitality,Suva City,-18.1453357,178.4227503,Holiday Inn,8
+Human,human,human-written,7,Gordon Street,street,Suva City,-18.1433507,178.4257469,Gordon Street,8
+Human,human,human-written,7,Victoria Parade,street,Suva City,-18.1443464,178.4233095,Victoria Parade,8
+Human,human,human-written,7,Old Town Hall,landmark,Suva City,-18.14248,178.4246,Old Town Hall,8
+Human,human,human-written,7,Victoria Parade,street,Suva City,-18.1443464,178.4233095,Victoria Parade,8
+Human,human,human-written,7,Southern Cross Hotel,hospitality,Suva City,-18.1484577,178.4462443,Southern Cross Hotel,8
+Human,human,human-written,7,Moala Street,street,Suva City,-18.1239127,178.4437311,Moala Street,8
+Human,human,human-written,7,Samabula,suburb,Suva City,-18.1173104,178.4426504,Samabula,8
+Human,human,human-written,7,Samabula,suburb,Suva City,-18.1173104,178.4426504,Samabula,8
+Human,human,human-written,7,Queen Elizabeth Drive,street,Suva City,-18.1606795,178.4276356,Queen Elizabeth Dr,8
+Human,human,human-written,7,Suva Grammar School,education,Suva City,-18.1609535,178.4368961,Suva Grammar School,8
+Human,human,human-written,7,Holiday Inn Suva,hospitality,Suva City,-18.1453357,178.4227503,Holiday Inn Suva,8
+Human,human,human-written,7,Victoria Parade,street,Suva City,-18.1443464,178.4233095,Victoria Parade,8
+Human,human,human-written,7,Princes Road,street,Suva City,-18.1257858,178.4394914,Princes Rd,8
+Human,human,human-written,7,Tanoa Plaza,hospitality,Suva City,-18.1436948,178.4264878,Tanoa Plaza,8
+Human,human,human-written,7,Tanoa Plaza,hospitality,Suva City,-18.1436948,178.4264878,Tanoa Plaza,8
+Human,human,human-written,7,Grand Pacific Hotel,landmark,Suva City,-18.1471566,178.4227537,Grand Pacific Hotel,8
+Human,human,human-written,7,Queen Elizabeth Drive,street,Suva City,-18.1606795,178.4276356,Queen Elizabeth Dr,8
+Human,human,human-written,7,Princes Road,street,Suva City,-18.1257858,178.4394914,Prince's Rd,8
+Human,human,human-written,7,Holiday Inn Suva,hospitality,Suva City,-18.1453357,178.4227503,Holiday Inn,8
